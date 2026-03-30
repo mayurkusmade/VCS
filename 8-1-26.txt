@@ -1,0 +1,12 @@
+VCS:
+ # Tracking a new file :
+To add Any file we have to write.
+
+# Committing Changes :
+Moving file from stage area to the git folder is called a commit
+Making Commits Creates Version or Snapshot of your project.
+It is always necessary to commit for any changes you make.
+command : git commit -m "YourCommitChages"
+m = message
+
+mlet 
